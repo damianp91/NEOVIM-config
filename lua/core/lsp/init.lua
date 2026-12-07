@@ -30,6 +30,7 @@ end
 return M
 
 -- NOTE: this is config 0.11+
+
 -- local M = {}
 -- local cmp_nvim_lsp = require("cmp_nvim_lsp")
 

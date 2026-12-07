@@ -21,7 +21,7 @@ return {
         version = 'LuaJIT',
       },
       diagnostics = {
-        globals = { 'vim' },
+        globals = { 'vim'}, -- hl only config for hyprland
       },
       telemetry = { enable = false },
       workspace = {
